@@ -1,7 +1,7 @@
 # My Second Repository - Web Development Exercises
 
 ## Description
-This repository contains a collection of web development exercises and projects. It includes a simple personal website built with HTML and CSS, featuring an "Hello world" page, and a second "Hello world" page. The project demonstrates the use of core HTML elements (headings, paragraphs, lists, images, and links), basic CSS styling, and a simple JavaScript interaction.
+This repository contains a collection of web development exercises and projects, we created in class. It includes a simple personal website built with HTML and CSS, featuring an "Hello world" page, and a second "Hello world" page. The project demonstrates the use of core HTML elements (headings, paragraphs, lists, images, and links), basic CSS styling, and a simple JavaScript interaction.
 
 ## Student Information
 - **Initials:** N.H.T.N
